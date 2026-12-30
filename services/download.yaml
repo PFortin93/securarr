@@ -49,7 +49,7 @@ services:
   # 2.11, the 5.2 login change) are handled by Sonarr ≥4.0.17 and
   # Radarr 6.x. Re-verify Sonarr/Radarr connectivity after major bumps.
   qbittorrent:
-    image: lscr.io/linuxserver/qbittorrent:5.2.4@sha256:b522f9f4b769f8f36d49d22d5eb6a92e9aa18904c6a1830b1439df511ec21983
+    image: lscr.io/linuxserver/qbittorrent:5.3.2@sha256:5f60c84225b8798b5e5d80773b5f9788858062ae925984be76718bea912f32a7
     container_name: qbittorrent
     environment:
       - PUID=${PUID}
@@ -74,7 +74,7 @@ services:
   # Usenet client. Deliberately NOT behind the VPN — usenet is over TLS
   # to a paid provider, and routing it through gluetun costs throughput.
   sabnzbd:
-    image: lscr.io/linuxserver/sabnzbd:5.1.3@sha256:793828eab1722556131d37187115a9d3e3b9703e03a55731a07f2e0fe4edc2c7
+    image: lscr.io/linuxserver/sabnzbd:5.2.0@sha256:361b58afad0cd626c467b70ee96380e8d06b7770146d5013271245fa3cc9590a
     container_name: sabnzbd
     environment:
       - PUID=${PUID}
